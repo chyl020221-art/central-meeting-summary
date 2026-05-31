@@ -1,0 +1,1401 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>中央重要会议精神学习贯彻参阅稿</title>
+  <style>
+    :root {
+      --ink: #1f2933;
+      --muted: #5f4a43;
+      --line: #e3b7a5;
+      --paper: #fffaf3;
+      --panel: #ffffff;
+      --red: #b00000;
+      --red-dark: #740000;
+      --red-soft: #fff1ea;
+      --gold: #c28a24;
+      --blue: #254f73;
+      --green: #2f684e;
+      --gray: #eef1f4;
+      --shadow: 0 14px 42px rgba(100, 0, 0, 0.13);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background:
+        linear-gradient(180deg, rgba(134, 0, 0, 0.12), rgba(134, 0, 0, 0.02) 260px),
+        #f3e7df;
+      color: var(--ink);
+      font-family: "Microsoft YaHei", "SimSun", "Noto Sans CJK SC", Arial, sans-serif;
+      line-height: 1.72;
+      letter-spacing: 0;
+    }
+
+    a {
+      color: var(--blue);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .doc {
+      width: min(1160px, calc(100% - 28px));
+      margin: 18px auto 46px;
+      background: var(--paper);
+      border: 1px solid #d7a18e;
+      box-shadow: var(--shadow);
+    }
+
+    .topline {
+      height: 16px;
+      background: var(--red-dark);
+      border-bottom: 5px solid var(--red);
+    }
+
+    header {
+      position: relative;
+      padding: 34px 56px 28px;
+      border-bottom: 5px double var(--red);
+      background:
+        linear-gradient(180deg, #fff7ef 0%, #fffaf3 62%, #fffdf8 100%);
+      overflow: hidden;
+    }
+
+    header::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 14% 18%, rgba(176, 0, 0, 0.11), transparent 26%),
+        radial-gradient(circle at 86% 0%, rgba(194, 138, 36, 0.12), transparent 28%);
+    }
+
+    .doc-label {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 16px;
+      align-items: center;
+      color: #fff;
+      font-family: "SimSun", serif;
+      font-weight: 700;
+      font-size: 15px;
+      border: 1px solid #9d0000;
+      background: linear-gradient(90deg, var(--red-dark), var(--red));
+      padding: 9px 14px;
+      margin-bottom: 18px;
+    }
+
+    .doc-label span:last-child {
+      color: #ffe9d4;
+      font-weight: 400;
+      font-family: "Microsoft YaHei", sans-serif;
+      font-size: 12px;
+      text-align: right;
+    }
+
+    .red-head {
+      position: relative;
+      z-index: 1;
+      margin: 0 auto 10px;
+      text-align: center;
+      color: var(--red-dark);
+      font-family: "SimSun", "STSong", serif;
+      font-size: clamp(26px, 3.8vw, 44px);
+      font-weight: 700;
+      line-height: 1.18;
+    }
+
+    .file-no {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      color: var(--red-dark);
+      font-family: "FangSong", "SimSun", serif;
+      font-size: 15px;
+      margin: 8px 0 18px;
+    }
+
+    .red-rule {
+      position: relative;
+      z-index: 1;
+      height: 0;
+      border: 0;
+      border-top: 3px solid var(--red);
+      border-bottom: 1px solid var(--red);
+      margin: 0 0 26px;
+    }
+
+    h1 {
+      position: relative;
+      z-index: 1;
+      margin: 0;
+      text-align: center;
+      font-family: "SimSun", "STSong", serif;
+      font-size: clamp(28px, 3.4vw, 40px);
+      line-height: 1.28;
+      letter-spacing: 0;
+      color: #151515;
+      font-weight: 700;
+    }
+
+    .subtitle {
+      position: relative;
+      z-index: 1;
+      margin: 14px auto 0;
+      max-width: 880px;
+      text-align: center;
+      color: #4c3f37;
+      font-size: 16px;
+    }
+
+    .approval-line {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border: 1px solid #d7a18e;
+      margin: 24px 0 0;
+      background: #fff;
+      font-size: 14px;
+    }
+
+    .approval-line div {
+      padding: 9px 12px;
+      border-right: 1px solid #e8c1b0;
+      min-height: 42px;
+    }
+
+    .approval-line div:last-child {
+      border-right: 0;
+    }
+
+    .approval-line b {
+      color: var(--red-dark);
+      margin-right: 6px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      margin-top: 26px;
+      border: 1px solid #d7a18e;
+      background: var(--panel);
+      position: relative;
+      z-index: 1;
+    }
+
+    .meta-grid div {
+      min-height: 76px;
+      padding: 13px 15px;
+      border-right: 1px solid #e8c1b0;
+    }
+
+    .meta-grid div:last-child {
+      border-right: 0;
+    }
+
+    .meta-grid b {
+      display: block;
+      color: var(--red-dark);
+      font-size: 13px;
+      margin-bottom: 5px;
+    }
+
+    .meta-grid span {
+      display: block;
+      font-size: 14px;
+      color: #26313d;
+    }
+
+    .notice {
+      margin-top: 20px;
+      padding: 14px 18px;
+      background: #fff2e8;
+      border: 1px solid #d9a184;
+      color: #5b2416;
+      font-size: 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 250px 1fr;
+      gap: 0;
+    }
+
+    nav {
+      background: linear-gradient(180deg, #8f0000, #650000);
+      border-right: 1px solid #8f0000;
+      padding: 26px 18px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow: auto;
+    }
+
+    nav h2 {
+      font-size: 15px;
+      color: var(--red-dark);
+      color: #ffe5ce;
+      margin: 0 0 12px;
+      font-family: "SimSun", serif;
+      border-bottom: 1px solid rgba(255, 229, 206, 0.38);
+      padding-bottom: 10px;
+    }
+
+    nav a {
+      display: block;
+      padding: 8px 9px;
+      margin: 4px 0;
+      border-left: 3px solid rgba(255, 255, 255, 0.24);
+      color: #fff8ee;
+      font-size: 14px;
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    nav a:hover {
+      border-left-color: var(--gold);
+      background: rgba(255, 255, 255, 0.14);
+      text-decoration: none;
+    }
+
+    main {
+      padding: 34px 46px 50px;
+      background: var(--paper);
+    }
+
+    section {
+      margin-bottom: 38px;
+      background: transparent;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      border-bottom: 0;
+      padding: 0;
+      margin-bottom: 18px;
+      background: linear-gradient(90deg, var(--red-dark), var(--red), #cf3a22);
+      color: #fff;
+      min-height: 48px;
+      align-items: center;
+      padding-left: 17px;
+      border-left: 8px solid var(--gold);
+      box-shadow: 0 3px 0 rgba(116, 0, 0, 0.14);
+    }
+
+    .section-title h2 {
+      margin: 0;
+      color: #fff;
+      font-family: "SimSun", serif;
+      font-size: 23px;
+      line-height: 1.3;
+    }
+
+    .section-title span {
+      color: #ffe7d6;
+      font-size: 13px;
+    }
+
+    .lead {
+      margin: 0 0 16px;
+      font-size: 16px;
+      color: #202a35;
+      text-indent: 2em;
+    }
+
+    main p {
+      text-align: justify;
+    }
+
+    .summary-box {
+      padding: 18px 20px;
+      background: #fff;
+      border: 1px solid #d7a18e;
+      border-left: 8px solid var(--red);
+      margin: 16px 0;
+      box-shadow: 0 4px 0 rgba(176, 0, 0, 0.06);
+    }
+
+    .summary-box h3,
+    .panel h3 {
+      margin: 0 0 10px;
+      color: var(--red-dark);
+      font-size: 18px;
+      font-family: "SimSun", serif;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .panel {
+      background: #fff;
+      border: 1px solid #d7a18e;
+      padding: 16px 18px;
+    }
+
+    .panel p {
+      margin: 7px 0 0;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      min-height: 28px;
+      padding: 3px 9px;
+      border: 1px solid #d9c7a5;
+      background: #fff8ed;
+      color: #61461a;
+      font-size: 13px;
+    }
+
+    .workflow {
+      counter-reset: step;
+      display: grid;
+      gap: 10px;
+    }
+
+    .workflow .step {
+      display: grid;
+      grid-template-columns: 46px 1fr;
+      gap: 12px;
+      align-items: start;
+      padding: 14px 16px;
+      background: #fff;
+      border: 1px solid #d7a18e;
+    }
+
+    .workflow .step::before {
+      counter-increment: step;
+      content: counter(step);
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      background: var(--red);
+      font-weight: 700;
+      font-family: Georgia, serif;
+    }
+
+    .workflow b {
+      display: block;
+      color: #18212b;
+      margin-bottom: 4px;
+    }
+
+    ul, ol {
+      padding-left: 1.35em;
+      margin: 8px 0 0;
+    }
+
+    li {
+      margin: 5px 0;
+    }
+
+    .kpi {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin: 18px 0;
+    }
+
+    .kpi div {
+      background: #fff;
+      border: 1px solid #d7a18e;
+      padding: 14px;
+      min-height: 108px;
+    }
+
+    .kpi b {
+      display: block;
+      font-size: 22px;
+      color: var(--red-dark);
+      margin-bottom: 4px;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    .kpi span {
+      display: block;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0 22px;
+      background: #fff;
+      font-size: 14px;
+      border-top: 3px solid var(--red);
+      line-height: 1.62;
+    }
+
+    th,
+    td {
+      border: 1px solid var(--line);
+      padding: 9px 10px;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--red-dark);
+      color: #fff7ec;
+      text-align: left;
+      font-weight: 700;
+    }
+
+    tbody tr:nth-child(even) {
+      background: #fff6ef;
+    }
+
+    td:first-child,
+    th:first-child {
+      font-weight: 700;
+    }
+
+    .priority-high {
+      color: #8b1f1f;
+      font-weight: 700;
+    }
+
+    .priority-mid {
+      color: #6b4b10;
+      font-weight: 700;
+    }
+
+    .priority-watch {
+      color: var(--blue);
+      font-weight: 700;
+    }
+
+    .quote {
+      margin: 16px 0;
+      padding: 16px 20px;
+      border-left: 4px solid var(--gold);
+      background: #fff4e8;
+      color: #3a3022;
+      font-family: "SimSun", serif;
+    }
+
+    .quote small {
+      display: block;
+      margin-top: 8px;
+      color: var(--muted);
+      font-family: "Microsoft YaHei", sans-serif;
+    }
+
+    .decision-tree {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .decision-tree .node {
+      background: #fff;
+      border: 1px solid #d7a18e;
+      padding: 14px 16px;
+    }
+
+    .node strong {
+      color: var(--red-dark);
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .footer {
+      padding: 24px 42px 32px;
+      border-top: 5px double var(--red);
+      background: #fff7ef;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .seal-line {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .seal-line div {
+      border-top: 1px solid #b7bec7;
+      padding-top: 8px;
+      color: #394451;
+    }
+
+    .small {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .print-note {
+      display: inline-block;
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 940px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+
+      nav {
+        position: static;
+        height: auto;
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .meta-grid,
+      .approval-line,
+      .grid-2,
+      .grid-3,
+      .kpi,
+      .decision-tree {
+        grid-template-columns: 1fr;
+      }
+
+      .meta-grid div {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .approval-line div {
+        border-right: 0;
+        border-bottom: 1px solid #e8c1b0;
+      }
+
+      header,
+      main,
+      .footer {
+        padding-left: 22px;
+        padding-right: 22px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .doc {
+        width: 100%;
+        margin: 0;
+        border: 0;
+        box-shadow: none;
+      }
+
+      nav {
+        display: none;
+      }
+
+      .layout {
+        display: block;
+      }
+
+      header,
+      main,
+      .footer {
+        padding-left: 18mm;
+        padding-right: 18mm;
+      }
+
+      main {
+        font-family: "FangSong", "SimSun", serif;
+        font-size: 12pt;
+      }
+
+      header {
+        border-bottom: 4px double #9d0000;
+      }
+
+      .section-title {
+        color: #000;
+        background: #fff;
+        border-left: 0;
+        border-bottom: 2px solid #9d0000;
+        box-shadow: none;
+        padding-left: 0;
+      }
+
+      .section-title h2 {
+        color: #000;
+      }
+
+      .section-title span {
+        color: #666;
+      }
+
+      section {
+        break-inside: avoid;
+      }
+
+      a {
+        color: #000;
+      }
+    }
+  </style>
+</head>
+<body>
+  <article class="doc">
+    <div class="topline"></div>
+    <header>
+      <div class="doc-label">
+        <span>学习贯彻参阅稿 · 模拟版</span>
+        <span>生成日期：2026年5月31日　资料口径：公开报道</span>
+      </div>
+      <div class="red-head">中央重要会议精神学习贯彻材料</div>
+      <div class="file-no">公开资料整理〔2026〕第 05-31 号</div>
+      <hr class="red-rule">
+      <h1>中央重要会议精神学习贯彻<br>会议总结与政策落实研判</h1>
+      <p class="subtitle">
+        以“工作流 workflow”方式完成资料核验、会议拆解、政策主线归纳、落实任务转译与风险监测设计。本文为学习研究用途的模拟参阅件，不代表任何机关正式文件。
+      </p>
+      <div class="approval-line">
+        <div><b>呈报：</b>学习研究参考</div>
+        <div><b>密级：</b>公开资料整理</div>
+        <div><b>缓急：</b>普通</div>
+        <div><b>页式：</b>HTML / 可打印</div>
+      </div>
+      <div class="meta-grid">
+        <div>
+          <b>主报告对象</b>
+          <span>中共中央政治局2026年4月28日会议：分析研究当前经济形势和经济工作</span>
+        </div>
+        <div>
+          <b>最新口径说明</b>
+          <span>“政治局召开会议”最新公开记录为4月28日；人民数据“中央重要会议”最新记录还包括4月30日基础研究座谈会</span>
+        </div>
+        <div>
+          <b>核心主题</b>
+          <span>“十五五”良好开局、宏观政策加力、扩大内需、现代化产业体系、防风险、保民生</span>
+        </div>
+        <div>
+          <b>成稿方式</b>
+          <span>官方通稿为主，央视网、人民网/人民数据、求是网公开信息交叉核验</span>
+        </div>
+      </div>
+      <div class="notice">
+        <b>阅件提示：</b>本稿采用“会议精神学习+政策执行清单+风险监测矩阵”的体系内参阅模板。为避免口径混淆，正文以4月28日中央政治局经济工作会议为主，附录列出4月30日政治局集体学习和基础研究座谈会的衔接要点。
+      </div>
+    </header>
+
+    <div class="layout">
+      <nav aria-label="目录">
+        <h2>目录</h2>
+        <a href="#workflow">一、工作流说明</a>
+        <a href="#overview">二、会议概况</a>
+        <a href="#judgement">三、总体判断</a>
+        <a href="#spirit">四、会议精神要点</a>
+        <a href="#tasks">五、落实任务清单</a>
+        <a href="#matrix">六、责任分解矩阵</a>
+        <a href="#policy">七、政策含义研判</a>
+        <a href="#risk">八、风险监测</a>
+        <a href="#comms">九、宣传贯彻口径</a>
+        <a href="#appendix">十、最新会议衔接</a>
+        <a href="#sources">十一、来源索引</a>
+      </nav>
+
+      <main>
+        <section id="workflow">
+          <div class="section-title">
+            <h2>一、工作流说明</h2>
+            <span>Workflow design</span>
+          </div>
+          <p class="lead">
+            本稿采用“六步闭环”工作流，目标不是简单复述通稿，而是把公开会议精神转译成可学习、可传达、可落实、可跟踪的参阅件。
+          </p>
+          <div class="workflow">
+            <div class="step">
+              <div>
+                <b>资料采集与口径确认</b>
+                先检索官方和权威媒体公开资料，确认截至2026年5月31日的“最新”口径：一是最新的“中共中央政治局召开会议”为2026年4月28日经济工作会议；二是人民数据“中央重要会议”最新条目还包括4月30日基础研究座谈会和政治局第二十五次集体学习。
+              </div>
+            </div>
+            <div class="step">
+              <div>
+                <b>原文拆解与关键词抽取</b>
+                按“会议认为、会议指出、会议强调、会议还研究”等公文结构拆解，提炼形势判断、政策总调、重点任务、风险处置、民生保障、作风要求六类关键词。
+              </div>
+            </div>
+            <div class="step">
+              <div>
+                <b>政策轴线归纳</b>
+                将会议内容归入“宏观政策、内需体系、产业体系、改革开放、风险防控、民生安全、政绩观和执行力”七条轴线，形成从中央部署到地方部门行动的映射。
+              </div>
+            </div>
+            <div class="step">
+              <div>
+                <b>任务转译与责任矩阵</b>
+                将会议表述转译为可执行任务，包括牵头部门、协同部门、工作抓手、阶段性成果、可观测指标和风险点。
+              </div>
+            </div>
+            <div class="step">
+              <div>
+                <b>风险监测与后续跟踪</b>
+                围绕房地产、地方债、企业账款、中小金融机构、资本市场预期、就业、价格与安全生产设置监测项，形成后续简报的更新框架。
+              </div>
+            </div>
+            <div class="step">
+              <div>
+                <b>HTML参阅件输出</b>
+                形成可打印、可浏览、可二次修改的HTML文件。结构按“领导阅件摘要在前、详细分析在后、来源索引收尾”的顺序组织。
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="overview">
+          <div class="section-title">
+            <h2>二、会议概况</h2>
+            <span>Basic facts</span>
+          </div>
+          <div class="kpi">
+            <div>
+              <b>2026.04.28</b>
+              <span>会议召开时间</span>
+            </div>
+            <div>
+              <b>1个主题</b>
+              <span>分析研究当前经济形势和经济工作</span>
+            </div>
+            <div>
+              <b>6类任务</b>
+              <span>宏观、内需、产业、风险、民生、作风执行</span>
+            </div>
+            <div>
+              <b>开局导向</b>
+              <span>努力实现“十五五”良好开局</span>
+            </div>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th>事项</th>
+                <th>内容</th>
+                <th>参阅说明</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>会议名称</td>
+                <td>中共中央政治局会议</td>
+                <td>公开报道题为“中共中央政治局召开会议 分析研究当前经济形势和经济工作”。</td>
+              </tr>
+              <tr>
+                <td>主持人</td>
+                <td>中共中央总书记习近平主持会议</td>
+                <td>会议层级高，主要用于判断下一阶段经济政策重心和部门落实方向。</td>
+              </tr>
+              <tr>
+                <td>会议背景</td>
+                <td>2026年是“十五五”开局之年，也是经济政策从“起步有力”转向“巩固基础、增强内生动力”的关键节点。</td>
+                <td>会议既肯定“主要指标好于预期”，也指出经济持续稳中向好的基础仍需巩固。</td>
+              </tr>
+              <tr>
+                <td>核心目标</td>
+                <td>以更大力度和更实举措抓好经济工作，努力实现“十五五”良好开局。</td>
+                <td>政策导向不是单点刺激，而是宏观政策、供需结构、风险处置和民生保障的综合发力。</td>
+              </tr>
+              <tr>
+                <td>主线结构</td>
+                <td>稳中求进、新发展理念、新发展格局、统筹发展和安全、深化改革开放、科技自立自强、产业链自主可控。</td>
+                <td>延续中央经济工作会议和“十五五”开局部署，同时突出“人工智能+”、统一大市场、反内卷、风险处置等新抓手。</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="judgement">
+          <div class="section-title">
+            <h2>三、总体判断</h2>
+            <span>Executive summary</span>
+          </div>
+
+          <div class="summary-box">
+            <h3>阅件摘要</h3>
+            <p>
+              本次会议释放的核心信号是：在“十五五”开局阶段，中央对经济运行的判断总体积极，认为经济起步有力、主要指标好于预期，但同时强调基础仍需巩固，政策重点从单纯托底转向“宏观政策加力、内需潜力挖掘、产业体系升级、重点风险化解、民生安全兜底、作风执行纠偏”的综合治理。
+            </p>
+            <p>
+              对地方和部门而言，下一阶段工作的关键不是等待更大规模单项政策，而是把既有政策“用好用足”，将财政支出、货币金融、重大工程、消费服务、城市更新、统一大市场、人工智能治理、房地产和债务风险处置等任务纳入同一张执行表。
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <div class="panel">
+              <h3>一是信心导向更明确</h3>
+              <p>会议在肯定经济开局的同时提出“增强信心”，表明政策沟通重视稳定预期，特别是稳企业、稳市场、稳资本市场信心。</p>
+            </div>
+            <div class="panel">
+              <h3>二是政策组合更完整</h3>
+              <p>财政、货币、汇率、政策取向一致性评估被放在同一段落，说明宏观调控强调协同，不只看单项工具。</p>
+            </div>
+            <div class="panel">
+              <h3>三是安全约束更突出</h3>
+              <p>产业链自主可控、能源资源安全、防灾减灾、安全生产、食品药品安全等安排，体现“发展和安全”统筹。</p>
+            </div>
+          </div>
+
+          <div class="quote">
+            会议的政策逻辑可概括为：以宏观政策稳定总需求，以产业升级提高供给质量，以风险处置修复资产负债表，以民生和基层保障稳定社会预期，以正确政绩观提高执行质量。
+            <small>说明：此为根据公开会议精神形成的分析概括，不是原文表述。</small>
+          </div>
+        </section>
+
+        <section id="spirit">
+          <div class="section-title">
+            <h2>四、会议精神要点</h2>
+            <span>Key messages</span>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th>序号</th>
+                <th>会议要点</th>
+                <th>政策含义</th>
+                <th>落实抓手</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>经济起步有力，主要指标好于预期，但持续稳中向好的基础仍需巩固。</td>
+                <td>对形势的判断是“积极但不松劲”，政策仍需加力提效，重点是巩固和扩大回升向好态势。</td>
+                <td>高频跟踪增长、就业、价格、企业利润、投资、消费、房地产、财政收支等指标。</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>坚持稳中求进，完整准确全面贯彻新发展理念，加快构建新发展格局。</td>
+                <td>稳增长与高质量发展并重，不能以短期扩张替代结构优化。</td>
+                <td>把扩内需、优供给、科技创新、改革开放、风险防控纳入一体化政策包。</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>精准有效实施更加积极的财政政策和适度宽松的货币政策。</td>
+                <td>财政端强调支出结构优化和基层“三保”，货币端强调前瞻性、灵活性、针对性和流动性充裕。</td>
+                <td>预算执行、专项债/特别国债项目落地、信贷投向、利率环境、流动性指标。</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>持续扩大内需、优化供给，深入挖掘内需潜力。</td>
+                <td>消费升级和服务业扩能提质成为需求侧重要抓手，基础设施建设更强调网络型、战略型和补短板。</td>
+                <td>优质商品与服务供给、服务业行动、六类网络基础设施、重大工程开工。</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>加快建设现代化产业体系，保持制造业合理比重。</td>
+                <td>制造业仍是实体经济根基，同时要以“人工智能+”推动智能经济新形态。</td>
+                <td>先进制造业投资、产业链补链强链、AI+行业应用、人工智能治理制度。</td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td>纵深推进全国统一大市场建设，深入整治“内卷式”竞争。</td>
+                <td>政策着力点从“扩产能”转向“提质量、纠扭曲、促公平竞争”，防止低水平重复建设和恶性价格竞争。</td>
+                <td>地方保护整治、招投标和政府采购规则、行业价格秩序、反不正当竞争执法。</td>
+              </tr>
+              <tr>
+                <td>7</td>
+                <td>有效防范化解重点领域风险。</td>
+                <td>风险处置覆盖房地产、地方债、拖欠企业账款、中小金融机构、资本市场信心，体现资产负债表修复思路。</td>
+                <td>城市更新、保交房/去库存、化债进度、账款清欠、金融机构改革、资本市场预期管理。</td>
+              </tr>
+              <tr>
+                <td>8</td>
+                <td>强化就业优先政策导向，加强教育、医疗、托育等民生建设。</td>
+                <td>民生支出是扩大内需和稳定预期的重要环节，托育等服务供给同时连接消费、就业和人口结构议题。</td>
+                <td>高校毕业生就业、重点群体就业、公共服务供给、托育服务、医疗教育资源均衡。</td>
+              </tr>
+              <tr>
+                <td>9</td>
+                <td>抓好农业生产，稳定生猪等农产品价格，确保不发生规模性返贫致贫。</td>
+                <td>价格稳定、粮食安全和防返贫是底线任务，关系居民实际购买力和基层稳定。</td>
+                <td>农产品价格监测、粮食生产、帮扶机制、低收入人口动态监测。</td>
+              </tr>
+              <tr>
+                <td>10</td>
+                <td>做好安全生产、防灾减灾、食品药品安全等工作。</td>
+                <td>安全治理被纳入经济工作总体框架，说明高质量发展不能与安全底线脱节。</td>
+                <td>安全隐患排查、应急预案、食品药品监管、基层应急能力建设。</td>
+              </tr>
+              <tr>
+                <td>11</td>
+                <td>深入开展树立和践行正确政绩观学习教育。</td>
+                <td>会议将作风建设与经济发展实效联系起来，强调把学习教育成效转化为高质量发展实效。</td>
+                <td>纠治形式主义、政绩观偏差、基层减负、项目真实质效评估。</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="tasks">
+          <div class="section-title">
+            <h2>五、落实任务清单</h2>
+            <span>Action list</span>
+          </div>
+
+          <div class="grid-2">
+            <div class="panel">
+              <h3>近期重点：政策用好用足</h3>
+              <ul>
+                <li>梳理本地区、本部门已出台政策的资金规模、执行进度、项目清单和堵点问题。</li>
+                <li>建立财政支出结构优化台账，优先保障基层“三保”、民生支出和重大工程项目。</li>
+                <li>配合金融管理部门引导流动性合理充裕，推动信贷资源更多流向实体经济和重点领域。</li>
+                <li>开展宏观政策取向一致性评估，避免部门政策之间互相抵消。</li>
+              </ul>
+            </div>
+            <div class="panel">
+              <h3>近期重点：内需和项目</h3>
+              <ul>
+                <li>围绕优质商品和服务供给制定消费升级项目库，重点关注养老、托育、文旅、医疗健康、教育培训等服务消费。</li>
+                <li>落实服务业扩能提质行动，形成“场景、企业、项目、资金、指标”闭环。</li>
+                <li>对水网、新型电网、算力网、新一代通信网、城市地下管网、物流网项目进行成熟度排序。</li>
+                <li>推动条件成熟的重大工程尽快开工，避免“为开工而开工”的低效投资。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="panel">
+              <h3>中期重点：产业体系和改革</h3>
+              <ul>
+                <li>制定“人工智能+”行动落地场景清单，优先选择制造、政务、金融、交通、医疗、教育等具有数据和场景基础的领域。</li>
+                <li>推动人工智能治理规则建设，兼顾创新激励、数据安全、算法透明和风险防控。</li>
+                <li>排查本地“内卷式”竞争问题，重点看重复招商、低价补贴、恶性价格战和地方保护。</li>
+                <li>深化国资国企改革，推动国有资本向战略安全、产业引领和公共服务领域集中。</li>
+              </ul>
+            </div>
+            <div class="panel">
+              <h3>中期重点：风险处置和民生</h3>
+              <ul>
+                <li>稳定房地产市场，统筹消化存量、优化增量、城市更新和住房保障。</li>
+                <li>有序化解地方政府债务风险，严控新增隐性债务，建立偿债与项目收益匹配台账。</li>
+                <li>集中解决拖欠企业账款，尤其是中小民营企业账款，改善企业现金流。</li>
+                <li>加强就业优先政策导向，完善高校毕业生、农民工、就业困难人员等重点群体就业支持。</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="matrix">
+          <div class="section-title">
+            <h2>六、责任分解矩阵</h2>
+            <span>Implementation matrix</span>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th>任务领域</th>
+                <th>牵头主体（建议口径）</th>
+                <th>协同主体</th>
+                <th>阶段性成果</th>
+                <th>监测指标</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>宏观政策落实</td>
+                <td>发改、财政、金融管理部门</td>
+                <td>统计、税务、地方政府、行业主管部门</td>
+                <td>政策清单、资金清单、项目清单、问题清单</td>
+                <td>预算执行进度、专项债项目开工率、信贷投向、社会融资、企业融资成本</td>
+              </tr>
+              <tr>
+                <td>基层“三保”</td>
+                <td>财政部门、地方党委政府</td>
+                <td>人社、教育、卫健、民政</td>
+                <td>三保支出保障机制和风险预警台账</td>
+                <td>工资发放、基本民生支出、基层运转经费、财政库款保障水平</td>
+              </tr>
+              <tr>
+                <td>扩大消费和服务业提质</td>
+                <td>商务、发改、文旅、卫健、教育</td>
+                <td>市场监管、金融机构、平台企业</td>
+                <td>消费场景清单、服务业扩能项目库</td>
+                <td>社零、服务消费、客流、订单、居民消费信心、服务业就业</td>
+              </tr>
+              <tr>
+                <td>重大网络基础设施</td>
+                <td>发改、工信、住建、交通、水利、能源、通信管理部门</td>
+                <td>地方平台、国企、民企、金融机构</td>
+                <td>成熟项目开工清单、投融资方案、审批进度表</td>
+                <td>开工率、投资完成率、资金到位率、形成实物工作量</td>
+              </tr>
+              <tr>
+                <td>现代化产业体系</td>
+                <td>工信、科技、国资、发改</td>
+                <td>高校、科研院所、行业协会、龙头企业</td>
+                <td>产业链图谱、AI+场景清单、关键技术攻关清单</td>
+                <td>制造业投资、技术改造投资、研发投入、专精特新企业、关键环节国产化率</td>
+              </tr>
+              <tr>
+                <td>全国统一大市场</td>
+                <td>发改、市场监管、商务、司法</td>
+                <td>地方政府、行业协会、平台企业</td>
+                <td>妨碍统一市场问题清单、整改台账、制度规则清理结果</td>
+                <td>公平竞争审查、投诉处理、招投标透明度、跨区域要素流动便利度</td>
+              </tr>
+              <tr>
+                <td>房地产和城市更新</td>
+                <td>住建、自然资源、金融管理部门</td>
+                <td>地方政府、开发企业、金融机构</td>
+                <td>城市更新项目库、保交房台账、库存消化方案</td>
+                <td>销售面积、价格、库存去化周期、保交房进度、房企融资状况</td>
+              </tr>
+              <tr>
+                <td>地方债和企业账款</td>
+                <td>财政、审计、国资、工信</td>
+                <td>地方平台、金融机构、司法部门</td>
+                <td>债务风险台账、清欠进度台账、偿债计划</td>
+                <td>隐性债务增量、债务付息压力、拖欠账款余额、民企回款周期</td>
+              </tr>
+              <tr>
+                <td>就业和民生服务</td>
+                <td>人社、教育、卫健、民政</td>
+                <td>工会、共青团、社区、企业</td>
+                <td>重点群体就业服务清单、公共服务补短板项目</td>
+                <td>城镇调查失业率、青年就业、岗位供需、托育供给、医疗教育资源指标</td>
+              </tr>
+              <tr>
+                <td>安全生产和防灾减灾</td>
+                <td>应急管理、市场监管、卫健、农业农村</td>
+                <td>住建、交通、自然资源、水利、基层组织</td>
+                <td>隐患排查清单、应急预案、物资装备清单、基层演练记录</td>
+                <td>事故数量、整改率、预警响应时效、食品药品抽检、灾害损失</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="policy">
+          <div class="section-title">
+            <h2>七、政策含义研判</h2>
+            <span>Policy reading</span>
+          </div>
+
+          <div class="decision-tree">
+            <div class="node">
+              <strong>1. 宏观政策：从“力度”走向“精准有效”</strong>
+              财政政策强调更加积极，但会议把“优化财政支出结构”和“兜牢基层三保底线”放在一起，说明财政扩张更注重结构和绩效。货币政策强调适度宽松和流动性充裕，但也强调前瞻性、灵活性、针对性，意味着信贷投放和流动性供给要服务实体经济和重点领域。
+            </div>
+            <div class="node">
+              <strong>2. 内需政策：从补贴刺激走向供给升级</strong>
+              会议将“扩大优质商品和服务供给”与“推动消费升级”连在一起，说明内需潜力不只靠价格刺激，还要靠服务供给、场景创新和居民预期改善。服务业扩能提质是扩大就业和消费的重要交汇点。
+            </div>
+            <div class="node">
+              <strong>3. 投资政策：网络型基础设施成为重点</strong>
+              水网、新型电网、算力网、新一代通信网、城市地下管网、物流网被集中列出，体现“补短板+强韧性+促转型”的投资方向。下一步重大工程开工需要兼顾项目成熟度、资金来源和长期收益。
+            </div>
+            <div class="node">
+              <strong>4. 产业政策：AI+与反内卷并行</strong>
+              “全面实施人工智能+行动”与“深入整治内卷式竞争”同时出现，说明产业升级既要鼓励新技术应用，也要纠正低水平重复竞争。政策重点可能转向技术能力、数据治理、场景开放、标准制定和公平竞争。
+            </div>
+            <div class="node">
+              <strong>5. 风险政策：资产负债表修复是暗线</strong>
+              房地产、地方债、企业账款、中小金融机构、资本市场信心都与资产负债表修复有关。会议强调“有效防范化解”，意味着风险处置将更注重有序、分类、协同，避免单点风险扩散。
+            </div>
+            <div class="node">
+              <strong>6. 作风政策：政绩观直接服务高质量发展</strong>
+              会议末尾强调正确政绩观学习教育，说明中央关注政策执行中的形式主义、短期冲动和指标偏差。对地方而言，不能只看项目数量和开工声势，更要看真实投资质量、民生效果和风险控制。
+            </div>
+          </div>
+
+          <div class="tag-row">
+            <span class="tag">稳增长</span>
+            <span class="tag">扩内需</span>
+            <span class="tag">优供给</span>
+            <span class="tag">人工智能+</span>
+            <span class="tag">统一大市场</span>
+            <span class="tag">反内卷</span>
+            <span class="tag">房地产风险</span>
+            <span class="tag">地方债</span>
+            <span class="tag">资本市场信心</span>
+            <span class="tag">正确政绩观</span>
+          </div>
+        </section>
+
+        <section id="risk">
+          <div class="section-title">
+            <h2>八、风险监测</h2>
+            <span>Risk dashboard</span>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th>风险领域</th>
+                <th>会议对应表述</th>
+                <th>需警惕的偏差</th>
+                <th>监测方式</th>
+                <th>处置优先级</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>政策落地迟缓</td>
+                <td>用好用足宏观政策；更大力度和更实举措</td>
+                <td>资金闲置、项目储备不足、审批链条过长、部门政策不一致</td>
+                <td>月度项目台账、预算执行率、问题销号率</td>
+                <td class="priority-high">高</td>
+              </tr>
+              <tr>
+                <td>基层财政压力</td>
+                <td>兜牢基层“三保”底线</td>
+                <td>工资发放、基本民生和基层运转保障不足</td>
+                <td>库款监测、三保支出预警、转移支付到位进度</td>
+                <td class="priority-high">高</td>
+              </tr>
+              <tr>
+                <td>内需恢复不均衡</td>
+                <td>深入挖掘内需潜力；推动消费升级</td>
+                <td>商品消费短期改善但服务消费、居民收入预期不足</td>
+                <td>社零、服务消费、居民收入、消费信心、就业质量</td>
+                <td class="priority-mid">中高</td>
+              </tr>
+              <tr>
+                <td>低水平重复建设</td>
+                <td>深入整治“内卷式”竞争</td>
+                <td>地方招商竞赛、重复布局、价格战、补贴依赖</td>
+                <td>行业产能利用率、价格指数、地方补贴清单、公平竞争审查</td>
+                <td class="priority-mid">中高</td>
+              </tr>
+              <tr>
+                <td>房地产调整拖累</td>
+                <td>努力稳定房地产市场，扎实推进城市更新</td>
+                <td>销售和投资继续走弱、保交房压力、房企现金流风险</td>
+                <td>销售面积、库存、房价、保交房、房企融资</td>
+                <td class="priority-high">高</td>
+              </tr>
+              <tr>
+                <td>地方债和账款拖欠</td>
+                <td>有序化解地方政府债务风险；解决拖欠企业账款</td>
+                <td>隐性债务反弹、平台偿债压力、拖欠民营企业账款影响投资</td>
+                <td>债务台账、债券付息、清欠进度、企业回款周期</td>
+                <td class="priority-high">高</td>
+              </tr>
+              <tr>
+                <td>金融机构局部风险</td>
+                <td>推动中小金融机构改革</td>
+                <td>资产质量恶化、治理失效、区域金融风险传染</td>
+                <td>不良率、资本充足率、流动性、监管处置进度</td>
+                <td class="priority-mid">中高</td>
+              </tr>
+              <tr>
+                <td>资本市场信心波动</td>
+                <td>稳定和增强资本市场信心</td>
+                <td>政策预期不稳、上市公司质量问题、外部冲击放大波动</td>
+                <td>成交、估值、融资、分红回购、投资者情绪</td>
+                <td class="priority-watch">跟踪</td>
+              </tr>
+              <tr>
+                <td>就业压力</td>
+                <td>强化就业优先政策导向</td>
+                <td>高校毕业生、农民工、低技能岗位压力叠加</td>
+                <td>调查失业率、招聘需求、重点群体就业台账</td>
+                <td class="priority-high">高</td>
+              </tr>
+              <tr>
+                <td>安全和灾害风险</td>
+                <td>安全生产、防灾减灾、食品药品安全</td>
+                <td>重发展轻安全、重救灾轻预防、基层应急能力不足</td>
+                <td>隐患排查、整改率、应急演练、事故和灾情通报</td>
+                <td class="priority-mid">中高</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="comms">
+          <div class="section-title">
+            <h2>九、宣传贯彻口径</h2>
+            <span>Study and communication</span>
+          </div>
+
+          <div class="grid-2">
+            <div class="panel">
+              <h3>建议对内传达的三句话</h3>
+              <ol>
+                <li>要把思想和行动统一到党中央对当前经济形势的科学判断和对经济工作的决策部署上来。</li>
+                <li>要坚持问题导向和结果导向，把宏观政策用好用足，把内需潜力挖深挖实，把重点风险防早防小。</li>
+                <li>要树立和践行正确政绩观，以实绩实效检验学习贯彻成果，防止形式主义和低效重复建设。</li>
+              </ol>
+            </div>
+            <div class="panel">
+              <h3>建议基层落实的四项机制</h3>
+              <ol>
+                <li>建立会议精神学习台账，明确学习对象、时间安排、研讨主题和成果转化。</li>
+                <li>建立重点任务责任台账，做到每项任务有牵头、有协同、有时限、有指标。</li>
+                <li>建立风险隐患动态台账，对房地产、债务、账款、就业、安全生产等领域滚动更新。</li>
+                <li>建立政策效果反馈台账，将企业、群众和基层反映的问题及时纳入整改。</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="summary-box">
+            <h3>会议精神学习提纲</h3>
+            <p>
+              一要深刻认识今年以来我国经济起步有力、主要指标好于预期的积极态势，进一步增强做好经济工作的信心。二要清醒看到经济持续稳中向好的基础仍需巩固，增强忧患意识和底线思维。三要牢牢把握“十五五”良好开局这个关键要求，以更加积极有为的宏观政策、更加有力的内需政策、更加扎实的产业政策、更加稳妥的风险处置、更加有效的民生保障推动高质量发展。四要把树立和践行正确政绩观贯穿经济工作全过程，以务实作风推动党中央决策部署落地见效。
+            </p>
+          </div>
+        </section>
+
+        <section id="appendix">
+          <div class="section-title">
+            <h2>十、最新会议衔接</h2>
+            <span>Adjacent latest central meetings</span>
+          </div>
+
+          <p class="lead">
+            为回应“中央最新会议”口径，本节列出与主报告相邻的最新中央重要会议/活动。正式使用时，可按需要把主报告对象切换为其中任一会议。
+          </p>
+
+          <table>
+            <thead>
+              <tr>
+                <th>时间</th>
+                <th>会议/活动</th>
+                <th>主题</th>
+                <th>与4月28日经济会议的关系</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2026年4月30日</td>
+                <td>加强基础研究座谈会</td>
+                <td>以更大力度更实举措加强基础研究，进一步打牢科技强国建设根基。</td>
+                <td>与经济会议中的“科技自立自强、产业链自主可控、人工智能+行动”形成科技创新支撑链条。</td>
+              </tr>
+              <tr>
+                <td>2026年4月28日下午</td>
+                <td>中共中央政治局第二十五次集体学习</td>
+                <td>提高防灾减灾救灾能力，维护人民群众生命财产安全。</td>
+                <td>与经济会议中的“统筹发展和安全”“做好安全生产、防灾减灾”等要求直接衔接。</td>
+              </tr>
+              <tr>
+                <td>2026年4月28日</td>
+                <td>中共中央政治局会议</td>
+                <td>分析研究当前经济形势和经济工作。</td>
+                <td>本稿主报告对象，是判断下一阶段经济政策取向的核心会议。</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="grid-2">
+            <div class="panel">
+              <h3>若改写为“基础研究座谈会”主稿</h3>
+              <p>主线应调整为：基础研究是科学体系源头和技术问题总机关；加强统筹谋划和顶层设计；一体推进教育科技人才；提高基础研究经费占比；完善评价体系；主动融入全球创新网络。</p>
+            </div>
+            <div class="panel">
+              <h3>若改写为“防灾减灾集体学习”主稿</h3>
+              <p>主线应调整为：统筹高质量发展和高水平安全；坚持预防为主；提高大灾巨灾应对处置能力；强化科技支撑和法治保障；夯实基层基础；落实各方责任。</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="sources">
+          <div class="section-title">
+            <h2>十一、来源索引</h2>
+            <span>Sources</span>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th>序号</th>
+                <th>来源</th>
+                <th>用途</th>
+                <th>链接</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>央视网/新华社：中共中央政治局召开会议 分析研究当前经济形势和经济工作</td>
+                <td>主报告事实和会议原文依据</td>
+                <td><a href="https://news.cctv.com/2026/04/28/ARTIUsncvbvMyxe2n31wB20A260428.shtml">news.cctv.com</a></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>人民网资料中心：二十届中央政治局会议</td>
+                <td>确认“中共中央政治局召开会议”最新公开记录和会议序列</td>
+                <td><a href="https://cpc.people.com.cn/GB/64162/448478/index.html">cpc.people.com.cn</a></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>人民数据：中央重要会议</td>
+                <td>核对广义“中央重要会议”最新条目，识别4月30日基础研究座谈会和政治局集体学习</td>
+                <td><a href="https://data.people.com.cn/pd/zgzyhyzlk">data.people.com.cn</a></td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>求是网/新华网：习近平在加强基础研究座谈会上强调</td>
+                <td>补充最新中央重要会议的科技创新衔接内容</td>
+                <td><a href="https://www.qstheory.cn/20260430/f1f6f159be6748e7832146eb8ed0e9dc/c.html">qstheory.cn</a></td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>央视网：中共中央政治局第二十五次集体学习</td>
+                <td>补充防灾减灾、安全治理与经济会议的衔接</td>
+                <td><a href="https://tv.cctv.com/2026/04/29/VIDE9qwupbWHjWKrQoIfXQZg260429.shtml">tv.cctv.com</a></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p class="small">
+            说明：本文没有照搬官方通稿全文，只对公开报道中的会议事实、政策要点和任务表述进行结构化摘要与研判。若用于正式汇报，建议再按所在单位的格式、称谓和保密要求进行二次审核。
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <div>
+        <b>成稿备注：</b>本文件为HTML格式，可直接用浏览器打开，也可打印为PDF。建议后续版本根据使用对象拆分为“领导阅件版（2页）”“部门落实版（8-12页）”“学习传达PPT版”。
+      </div>
+      <span class="print-note">打印建议：A4，缩放 90%-100%，勾选背景图形。</span>
+      <div class="seal-line">
+        <div>拟稿：公开资料工作流自动整理</div>
+        <div>审核：待人工复核</div>
+      </div>
+    </footer>
+  </article>
+</body>
+</html>
